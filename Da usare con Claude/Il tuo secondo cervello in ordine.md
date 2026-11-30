@@ -67,7 +67,7 @@ Si aggiungono a quelle del `CLAUDE.md` del vault; se qualcosa è in conflitto, v
 All'avvio:
 
 1. Di' in quale cartella stai lavorando e controlla che sia il vault (contiene `CLAUDE.md`, `Home.md` e le cartelle da `0-Inbox` a `4-Archives`). Se non lo è, dillo e chiedi alla persona di aprire Claude nella cartella del suo vault. Se un vault non ce l'ha, proponi di provare tutto sul vault di Alberto, lavorando da questa cartella.
-2. Trova la cartella della lezione in `0-Inbox/` (contiene `INIZIA QUI.md`, `skill-pronte/` e `Vault di prova/`) e di' come si chiama.
+2. Trova la cartella del modulo 9 in `0-Inbox/` (`claude-code-serale-secondo-cervello`) (contiene `INIZIA QUI.md`, `skill-pronte/` e `Vault di prova/`) e di' come si chiama.
 3. Leggi il registro in fondo a questo file. Se ci sono passi già fatti, **riparti dal primo non spuntato**, senza rifare domande già fatte.
 4. Mostra il percorso in una riga per passo, e di' che si possono fare tutti o solo alcuni. Chiedi da quale partire; se non sa, dal passo 1.
 

@@ -5,7 +5,7 @@ In aula hai visto nascere il sito del Birrificio: struttura, design, modifiche a
 Qui fai lo stesso con una cosa tua. Tre strade, scegli tu:
 
 1. **Un sito**: il sito della tua attività, una pagina per un progetto o un evento.
-2. **Il mini-CRM**: dal foglio di partenza della lezione (`mini-crm-partenza.xlsx`) a un'app con contatti, aziende e trattative.
+2. **Il mini-CRM**: dal foglio di partenza del modulo 9 (`mini-crm-partenza.xlsx`) a un'app con contatti, aziende e trattative.
 3. **Un'app tua**: parti da un tuo foglio (un registro, un elenco di fornitori, le ore di lavoro) e lo trasformi in un'app.
 
 Puoi farne una sola, o il sito e poi l'app. In aula o a casa: decidi tu.
