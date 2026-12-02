@@ -4,11 +4,19 @@ In aula hai visto nascere il sito del Birrificio: struttura, design, modifiche a
 
 Qui fai lo stesso con una cosa tua. Tre strade, scegli tu:
 
-1. **Un sito**: il sito della tua attività, una pagina per un progetto o un evento.
+1. **Un sito**: il sito della tua attività, una pagina per un progetto o un evento. Non serve volere un'app: un sito fatto bene è già un ottimo risultato.
 2. **Il mini-CRM**: dal foglio di partenza del modulo 9 (`mini-crm-partenza.xlsx`) a un'app con contatti, aziende e trattative.
 3. **Un'app tua**: parti da un tuo foglio (un registro, un elenco di fornitori, le ore di lavoro) e lo trasformi in un'app.
 
 Puoi farne una sola, o il sito e poi l'app. In aula o a casa: decidi tu.
+
+Se non sai cosa costruire, il sito della tua attività va benissimo: chi sei, cosa fai, come contattarti. Oppure una di queste quattro app, da provare con dati inventati:
+
+- **Le ore per cliente**: segni le ore di lavoro e vedi il totale del mese da fatturare.
+- **Spese e scadenze**: le fatture dei fornitori, quando vanno pagate, cosa scade questo mese.
+- **I preventivi**: a chi li hai mandati, quanto valgono, quando richiamare, quanti sono stati accettati.
+- **Le prenotazioni**: la tua agenda degli appuntamenti con i clienti e i posti liberi della settimana, gestita solo da te.
+
 
 ## Cosa avrai alla fine
 
@@ -18,6 +26,8 @@ Puoi farne una sola, o il sito e poi l'app. In aula o a casa: decidi tu.
 - **Un link** che funziona da qualsiasi computer e dal telefono, pubblicato con Vercel.
 - **Per l'app: i dati in Supabase**, protetti da regole che fanno entrare solo te.
 - **Un controllo di sicurezza** fatto con `/controlla-sicurezza` prima di dare il link a qualcuno.
+
+Due skill in più, facoltative, nella cartella `skill-pronte/`: **`cybersecurity`**, il controllo di sicurezza approfondito che uso io, per quando l'app tiene dati veri; **`taste-skill`**, per dare al sito un aspetto curato e non da modello già visto (è di un altro autore, con licenza libera). Si installano nelle skill personali, come `controlla-sicurezza`.
 
 ## Cosa ti serve prima di partire
 
@@ -78,7 +88,7 @@ Valgono insieme a quelle del `CLAUDE.md` della cartella in cui lavori; se qualco
 
 ## Parte A - Nel vault: prepara la cartella
 
-1. **Cosa costruiamo.** Chiedi quale delle tre strade (sito, mini-CRM, app tua). Se sceglie il sito, chiedi per chi è (la sua attività, un progetto, un evento) e se ha già testi, foto e logo nel vault. Se sceglie un'app sua, chiedi quale foglio e cosa ci fa oggi.
+1. **Cosa costruiamo.** Chiedi quale delle tre strade (sito, mini-CRM, app tua). Se la persona non sa cosa costruire, proponi il sito della sua attività oppure le quattro idee in cima a questa guida (ore per cliente, spese e scadenze, preventivi, prenotazioni gestite da lei), con dati inventati. Se sceglie il sito, chiedi per chi è (la sua attività, un progetto, un evento) e se ha già testi, foto e logo nel vault. Se sceglie un'app sua, chiedi quale foglio e cosa ci fa oggi.
 2. **Il nome della cartella.** Proponi un nome corto, minuscolo, con i trattini (`sito-studio-rossi`, `mini-crm`). La cartella va in `_Progetti Sviluppo` sul Desktop: sul Mac `~/Desktop/_Progetti Sviluppo/[nome]/`, su Windows `C:\Users\[nome-utente]\Desktop\_Progetti Sviluppo\[nome]\`. Spiega in una riga perché fuori dal vault: il vault è per la conoscenza, il codice ha la sua casa.
 3. **Cosa ci copi.** Annuncia l'elenco e aspetta il sì:
    - questa guida, con il nome `GUIDA.md`;
@@ -86,7 +96,7 @@ Valgono insieme a quelle del `CLAUDE.md` della cartella in cui lavori; se qualco
    - per il mini-CRM: `mini-crm-partenza.xlsx`;
    - per il sito: i testi, le foto e il logo che la persona ha scelto dal vault (copie: gli originali restano dove sono).
    Poi crea la cartella e copia i file con i comandi del terminale. Per l'app tua, il foglio lo copia la persona nella cartella (dal Finder o da Esplora file), perché sta fuori dal vault.
-4. **La skill di sicurezza.** Se `controlla-sicurezza` non è ancora installata, proponi di installarla ora, seguendo `skill-pronte/COME INSTALLARLE.md` della cartella: va nelle skill personali, non nel vault.
+4. **Le skill per il progetto.** Se `controlla-sicurezza` non è ancora installata, proponi di installarla ora, seguendo `skill-pronte/COME INSTALLARLE.md` della cartella: va nelle skill personali, non nel vault. Poi chiedi se vuole anche `taste-skill` (per il sito) e `cybersecurity` (per un'app con dati veri): si installano nello stesso modo, solo con il sì.
 5. **Il passaggio.** Di' alla persona di aprire nell'app una conversazione nuova scegliendo la cartella del progetto e di scrivere «Leggi GUIDA.md e guidami». Aggiorna «Dove sei» nella copia `GUIDA.md` del progetto e scrivi nel registro di questa guida, nel vault, quale progetto è partito e dove.
 
 ## Parte B - Nella cartella del progetto: costruisci
@@ -96,7 +106,7 @@ All'avvio: controlla di essere nella cartella del progetto (contiene `GUIDA.md`)
 ### Il sito
 
 1. **Struttura.** Scrivi tu: chiedi alla persona di descrivere il sito con parole sue, come in aula: «Fammi il sito di [chi]: [le sezioni che vuole]». Proponi le pagine o le sezioni, poche: per un sito vetrina basta spesso una pagina sola, con chi siamo, cosa facciamo, dove trovarci e i contatti.
-2. **Design.** Chiedi lo stile: colori, caratteri, l'atmosfera in tre parole, un sito che le piace. Usa i testi e le foto copiati dal vault; dove mancano, scrivi testi provvisori chiaramente segnati come da sostituire, e non inventare fatti (prezzi, orari, numeri).
+2. **Design.** Chiedi lo stile: colori, caratteri, l'atmosfera in tre parole, un sito che le piace. Se `taste-skill` è installata, usala per le scelte di aspetto e dillo alla persona. Usa i testi e le foto copiati dal vault; dove mancano, scrivi testi provvisori chiaramente segnati come da sostituire, e non inventare fatti (prezzi, orari, numeri).
 3. **Guarda.** Scrivi i file e apri la pagina nel browser (sul Mac `open index.html`; su Windows `start index.html`). Chiedi di guardarla anche stringendo la finestra, come sarà sul telefono.
 4. **Modifica.** Scrivi tu: chiedi alla persona due o tre modifiche a parole, come a un grafico («il titolo più grande», «togli questa sezione»). Falle, poi riapri la pagina.
 5. **Online.** Vai al passo «Online» più sotto, poi al controllo di sicurezza.
@@ -126,7 +136,7 @@ All'avvio: controlla di essere nella cartella del progetto (contiene `GUIDA.md`)
 
 ### Prima di dare il link: `/controlla-sicurezza`
 
-Scrivi tu: chiedi alla persona di lanciare `/controlla-sicurezza` nella cartella del progetto. Se la skill non compare, installala prima (Parte A, punto 4). Per l'app, i dati veri entrano solo dopo un controllo senza problemi gravi.
+Scrivi tu: chiedi alla persona di lanciare `/controlla-sicurezza` nella cartella del progetto. Se la skill non compare, installala prima (Parte A, punto 4). Per l'app, i dati veri entrano solo dopo un controllo senza problemi gravi. Se l'app terrà dati veri di clienti e `cybersecurity` è installata, proponi anche quel controllo, più approfondito: prima l'audit, le correzioni solo con il sì.
 
 ### Una modifica a voce (facoltativo)
 

@@ -13,10 +13,10 @@ La persona ha scaricato la cartella del modulo 9 del corso Claude Code serale (i
 
 | La persona dice | Cosa fai |
 |---|---|
-| Vuole mettere in ordine il suo secondo cervello (pulizia, memoria, skill, knowledge) | Segui `Da usare con Claude/Il tuo secondo cervello in ordine.md` |
+| Vuole mettere in ordine il suo secondo cervello (pulizia, memoria, skill) | Segui `Da usare con Claude/Il tuo secondo cervello in ordine.md` |
 | Vuole solo installare le skill del modulo | Fai il Passo 1 di quella guida |
 | Vuole provare le skill senza toccare il suo vault | La stessa guida, scegliendo al Passo 1 il vault di Alberto (`Vault di prova/`) |
-| Vuole fare il suo sito, il mini-CRM o un'app sua | Segui `Da usare con Claude/Il tuo sito e la tua prima app.md`, Parte A |
+| Vuole fare il suo sito, il mini-CRM o un'app sua, anche se non sa ancora quale | Segui `Da usare con Claude/Il tuo sito e la tua prima app.md`, Parte A |
 | Vuole mettere il suo vault su GitHub, con GitHub Desktop | Segui `Da usare con Claude/Metti il vault su GitHub.md` |
 | Vuole capire GitHub, Vercel e Supabase prima di partire | Leggi con lei `Gli strumenti per mettere online.md` e rispondi alle domande |
 | Vuole preparare l'email del compito | Segui `Traccia del compito.md`: compila le parti che trovi nei diari e nelle note, le altre le scrive lei |
@@ -29,7 +29,7 @@ Se la persona non sa scegliere, chiedi se oggi preferisce lavorare sul suo secon
 - Prima di creare, modificare, copiare o installare un file, di' quale e dove, e aspetta il sì.
 - Non leggere fuori dal vault. Le eccezioni sono scritte nelle guide (la cartella degli appunti di Claude con `/stato-memory`, la cartella del progetto del sito o dell'app) e si annunciano prima.
 - Le chiavi non si leggono e non si scrivono mai in chat.
-- I file d'esempio (il vault di Alberto, i suoi cassetti di knowledge, il foglio del mini-CRM) sono inventati: non si copiano nel vault della persona.
+- I file d'esempio (il vault di Alberto, il foglio del mini-CRM) sono inventati: non si copiano nel vault della persona.
 - Non spostare questo file né la cartella scaricata senza un sì esplicito.
 - Se qualcosa non torna, chiedi cosa vede sullo schermo e spiega in parole semplici.
 
@@ -37,15 +37,13 @@ Se la persona non sa scegliere, chiedi se oggi preferisce lavorare sul suo secon
 
 Dopo aver chiesto a Claude di leggere questo file, rispondi alla sua domanda. Ci sono due strade, indipendenti: scegli tu da quale partire, e se fare tutte e due.
 
-**Il tuo secondo cervello in ordine**, in sei passi:
+**Il tuo secondo cervello in ordine**, in quattro passi:
 
-1. **Le tre skill**: `/stato-vault`, `/stato-memory` e `/youtube-notes`, installate nel tuo vault.
+1. **Le due skill**: `/stato-vault` e `/stato-memory`, installate nel tuo vault.
 2. **Il check-up della struttura**: collegamenti rotti, mappe da aggiornare, file fuori posto, progetti fermi.
 3. **Il check-up della memoria**: quanto sono pieni istruzioni, appunti di Claude e MEMORY dei progetti, e cosa c'è di vecchio o in contrasto.
 4. **Una skill che migliora**: ne correggi una alla radice, dopo un errore.
-5. **Il tuo knowledge**: i primi cassetti di quello che vale per tutti i clienti.
-6. **Nutrire il sistema da fuori**: una nota da un video.
 
-**Il tuo sito e la tua prima app**: un sito, il mini-CRM dal foglio del modulo o un'app tua. Dalla cartella del progetto al link online, con il controllo di sicurezza prima di condividerlo.
+**Il tuo sito e la tua prima app**: il sito della tua attività, il mini-CRM dal foglio del modulo o un'app tua. Dalla cartella del progetto al link online, con il controllo di sicurezza prima di condividerlo. Se non sai cosa costruire, la guida ti propone quattro idee di app. Ci sono anche due skill in più: `cybersecurity`, per un controllo di sicurezza approfondito, e `taste-skill`, per un sito che non sembri fatto in serie.
 
 Puoi fermarti quando vuoi, dicendo «ci fermiamo qui». La volta dopo si riparte da dove eri.

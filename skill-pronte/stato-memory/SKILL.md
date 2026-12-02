@@ -52,7 +52,7 @@ Poi chiedi da dove partire: dal rosso, da un progetto preciso, oppure da tutto.
 2. **Decisioni superate non segnate**: si segnano «SUPERATA il AAAA-MM-GG», con il rimando a quella nuova, senza cancellarle. Se la nuova **precisa** la vecchia senza sostituirla, la vecchia resta valida.
 3. **Lo stato nel posto sbagliato**: sezioni come «a che punto siamo», «prossimi passi», «da fare». Sono fotografie che invecchiano: il loro posto è `## Stato corrente`, in cima al diario più recente in `attivita/`. Se il diario non c'è, chiedi dove metterle.
 4. **Voci troppo lunghe**: una decisione si dice in poche righe, con il perché. Il come (i passaggi, i dettagli) va nel diario o in un documento del progetto: proponi la versione corta e dove spostare il resto.
-5. **Cose che valgono per tutti i clienti**: se nel vault c'è `_claude/knowledge/`, proponi di spostarle lì, nel cassetto giusto.
+5. **Cose che valgono per tutti i clienti**: proponi di spostarle nel `CLAUDE.md` del vault, in una riga, o in un file che il `CLAUDE.md` richiama.
 
 **Nell'indice degli appunti di Claude:**
 

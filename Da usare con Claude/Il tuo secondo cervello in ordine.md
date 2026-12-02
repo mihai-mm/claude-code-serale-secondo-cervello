@@ -1,23 +1,20 @@
 # Il tuo secondo cervello in ordine
 
-In aula Alberto, tre mesi dopo, ha trovato le crepe del suo sistema: due decisioni in contrasto, una cartella ferma, un collegamento a un file rinominato, una skill che sbagliava. Le ha sistemate con due comandi, ha corretto la skill alla radice e ha cominciato a mettere da parte quello che vale per tutti i clienti.
+In aula Alberto, tre mesi dopo, ha trovato le crepe del suo sistema: due decisioni in contrasto, una cartella ferma, un collegamento a un file rinominato, una skill che sbagliava. Le ha sistemate con due comandi e ha corretto la skill alla radice.
 
 Qui fai lo stesso sul tuo secondo cervello. Puoi fare tutti i passi o solo quelli che ti servono, in aula o a casa: lo decidi tu.
 
 ## Cosa avrai alla fine
 
-- **Tre skill nuove nel vault**: `/stato-vault`, `/stato-memory` e `/youtube-notes`, da rilanciare quando vuoi.
+- **Due skill nuove nel vault**: `/stato-vault` e `/stato-memory`, da rilanciare quando vuoi.
 - **Il vault controllato**: collegamenti, mappe, Inbox, progetti fermi. Sistemato quello che hai deciso tu.
 - **La memoria misurata e pulita**: quanto sono pieni istruzioni, appunti di Claude e MEMORY dei progetti, e cosa c'era di vecchio o in contrasto.
 - **Una tua skill migliorata**, corretta alla radice dopo un errore.
-- **Il tuo knowledge avviato**: i primi cassetti in `_claude/knowledge/`, con una voce vera, e la riga nel `CLAUDE.md` che dice a Claude di usarli.
-- **Una nota nelle Risorse**, da un video che hai scelto tu.
 
 ## Cosa ti serve prima di partire
 
 - L'app di Claude per computer e il tuo vault, con la cartella del modulo 9 in `0-Inbox/`.
 - Non serve un vault pieno. Se è quasi vuoto, o non vuoi toccarlo, i controlli li provi sul **vault di Alberto** (`Vault di prova/` nella cartella della lezione), con dati inventati.
-- Per il passo 6, il link di un video YouTube che ti è utile.
 
 ## Come si usa
 
@@ -43,7 +40,7 @@ Puoi fermarti quando vuoi, dicendo «ci fermiamo qui». La volta dopo si riparte
 
 Claude aggiorna queste tre righe alla fine di ogni passo, e il registro in fondo al file.
 
-- **Passo attuale**: 1 di 6
+- **Passo attuale**: 1 di 4
 - **Su quale vault**: -
 - **Note**: -
 
@@ -53,12 +50,12 @@ Si aggiungono a quelle del `CLAUDE.md` del vault; se qualcosa è in conflitto, v
 
 1. **Sei la guida, un passo alla volta.** Mai due passi senza la conferma della persona. Una domanda alla volta, con opzioni numerate quando servono.
 2. **Annuncia prima di scrivere.** Prima di creare, modificare, spostare o copiare un file dici quale, dove e con cosa, e aspetti il sì. Il registro di questa guida lo aggiorni senza chiedere.
-3. **Decide la persona.** Quale decisione vale, cosa archiviare, cosa mettere nel knowledge: tu trovi e proponi, lei sceglie.
+3. **Decide la persona.** Quale decisione vale, cosa archiviare, cosa correggere: tu trovi e proponi, lei sceglie.
 4. **La persona fa i gesti della lezione.** Quando un passo dice «scrivi tu», mostra la frase o il comando e aspetta che lo scriva lei: lanciare `/stato-vault` e `/stato-memory` e chiedere la correzione di una skill sono le mosse che deve saper rifare da sola.
 5. **Niente letture fuori dal vault.** Unica eccezione: la cartella degli appunti automatici di Claude, con `/stato-memory`, dopo averlo detto alla persona. Dentro il vault leggi solo ciò che serve al passo; non aprire diari personali (`Daily/`) né aree private senza un sì.
 6. **Non dare per scontato** che la persona abbia clienti, progetti in corso, skill che sbagliano o il vault su GitHub. Se un passo non si applica, si salta e si scrive nel registro.
-7. **I file d'esempio sono inventati** (il vault di Alberto, i suoi cassetti di knowledge): servono a capire, non si copiano nel vault della persona.
-8. **Spiega ogni termine nuovo** la prima volta: collegamento, mappa, diario, MEMORY, appunti di Claude, knowledge, skill.
+7. **I file d'esempio sono inventati** (il vault di Alberto): servono a capire, non si copiano nel vault della persona.
+8. **Spiega ogni termine nuovo** la prima volta: collegamento, mappa, diario, MEMORY, appunti di Claude, skill.
 9. **Intoppi.** Se qualcosa non torna, chiedi cosa vede sullo schermo o uno screenshot, poi spiega: cosa è successo, perché, l'unica cosa da fare adesso e la strada alternativa. Due tentativi al massimo con lo stesso errore.
 10. **Lascia questo file al suo posto.** Non spostarlo né eliminarlo senza un sì esplicito.
 
@@ -67,21 +64,21 @@ Si aggiungono a quelle del `CLAUDE.md` del vault; se qualcosa è in conflitto, v
 All'avvio:
 
 1. Di' in quale cartella stai lavorando e controlla che sia il vault (contiene `CLAUDE.md`, `Home.md` e le cartelle da `0-Inbox` a `4-Archives`). Se non lo è, dillo e chiedi alla persona di aprire Claude nella cartella del suo vault. Se un vault non ce l'ha, proponi di provare tutto sul vault di Alberto, lavorando da questa cartella.
-2. Trova la cartella del modulo 9 in `0-Inbox/` (`claude-code-serale-secondo-cervello`) (contiene `INIZIA QUI.md`, `skill-pronte/` e `Vault di prova/`) e di' come si chiama.
+2. Trova la cartella del modulo 9 in `0-Inbox/` (`claude-code-serale-secondo-cervello`) (contiene `ESERCITAZIONE.md`, `skill-pronte/` e `Vault di prova/`) e di' come si chiama.
 3. Leggi il registro in fondo a questo file. Se ci sono passi già fatti, **riparti dal primo non spuntato**, senza rifare domande già fatte.
 4. Mostra il percorso in una riga per passo, e di' che si possono fare tutti o solo alcuni. Chiedi da quale partire; se non sa, dal passo 1.
 
 Dopo ogni passo: spunta la casella con la data (`✅ AAAA-MM-GG`; un passo che non si applica si spunta con «saltato: ...»), aggiorna «Dove sei» e aggiungi una riga in cima al registro con ciò che serve per riprendere. Poi chiedi: «continuiamo con il prossimo passo o ci fermiamo qui?».
 
-## I sei passi
+## I quattro passi
 
-### Passo 1 - Le tre skill e su quale vault
+### Passo 1 - Le due skill e su quale vault
 
-1. **Installa.** Spiega in tre righe le tre skill (`/stato-vault` guarda dove stanno i file, `/stato-memory` cosa c'è scritto e quanto è pieno, `/youtube-notes` porta dentro il sapere da fuori). Proponi di copiare le tre cartelle da `skill-pronte/` della cartella del modulo 9 in `.claude/skills/` del vault, e di aggiungere tre righe alla tabella delle procedure del `CLAUDE.md` del vault (se la tabella c'è), con quando si usano. Con il sì, copia e aggiungi. Avvisa prima che l'app chiederà il permesso di scrivere in `.claude/`.
+1. **Installa.** Spiega in due righe le due skill (`/stato-vault` guarda dove stanno i file, `/stato-memory` cosa c'è scritto e quanto è pieno). Proponi di copiare le due cartelle da `skill-pronte/` della cartella del modulo 9 in `.claude/skills/` del vault, e di aggiungere due righe alla tabella delle procedure del `CLAUDE.md` del vault (se la tabella c'è), con quando si usano. Con il sì, copia e aggiungi. Avvisa prima che l'app chiederà il permesso di scrivere in `.claude/`.
 2. **Controlla** che compaiano: chiedi alla persona di scrivere `/` e cercarle nel menu. Se non ci sono, `/reload-skills`.
 3. **Su quale vault.** Chiedi: «Facciamo i controlli sul tuo vault o, prima, sul vault di Alberto per vedere come funzionano?». Consiglia il suo vault se ha almeno un progetto con diario e MEMORY; il vault di Alberto se è quasi vuoto o se preferisce vedere prima su dati inventati. Scrivi la scelta in «Dove sei». Sul vault di Alberto i controlli e le correzioni si fanno solo dentro `Vault di prova/`.
 
-`controlla-sicurezza`, la quarta skill della cartella, serve per il sito e l'app: la installa l'altra guida.
+Le altre skill della cartella (`controlla-sicurezza`, `cybersecurity`, `taste-skill`) servono per il sito e l'app: le installa l'altra guida.
 
 ### Passo 2 - Il check-up della struttura: `/stato-vault`
 
@@ -107,19 +104,6 @@ Si fa sul vault della persona, non sul vault di Alberto.
 
 4. Leggi la skill, proponi la modifica (prima e dopo, in poche righe) e aspetta il sì. Correggi la regola, non il caso singolo.
 
-### Passo 5 - Il tuo knowledge
-
-1. Spiega in quattro righe i quattro cassetti di `_claude/knowledge/`: `clients/` (le persone, oltre il singolo progetto), `decisions/` (le scelte della tua attività, con il perché), `patterns/` (quello che hai visto funzionare più volte), `stack/` (come usi i tuoi strumenti, una scheda per strumento). E la domanda: «vale solo per questo cliente o per tutti?». Mostra un esempio dalla cartella `Esempio di knowledge/` della lezione.
-2. **Cerca i candidati** nel vault, dopo aver detto quali file leggi: i `MEMORY.md` dei progetti, gli ultimi diari, il `PROFILO.md`. Proponi al massimo quattro voci, una per cassetto, che valgono per tutti i clienti. Se il vault è quasi vuoto, chiedi alla persona una cosa per cassetto, a voce.
-3. **Scrivi solo le voci scelte**, una alla volta, con il sì: file corto, con il blocco iniziale (`tipo:` e `aggiornato:`), il perché e la fonte, come negli esempi. Si crea solo il cassetto che ha almeno una voce: niente cartelle vuote.
-4. **La riga nel `CLAUDE.md`.** Proponi di aggiungere, nella tabella «COME È ORGANIZZATO IL VAULT», sotto la riga di `_claude/`, la riga che trovi in `Esempio di knowledge/COME USARLO.md`. Con il sì, aggiungila e rileggila. Se nel `MEMORY.md` di un progetto c'è una voce che hai appena copiato nel knowledge, chiedi se lasciarla lì o sostituirla con un rimando.
-
-### Passo 6 - Nutrire il sistema da fuori: `/youtube-notes`
-
-1. Chiedi il link di un video utile al lavoro della persona.
-2. Scrivi tu: chiedi di lanciare `/youtube-notes` con il link. La skill mostra la nota in chat, propone i collegamenti con il motivo e salva solo con il sì.
-3. Ricorda che vale anche per un PDF o un articolo.
-
 ### Facoltativo - Una versione di prima, con GitHub
 
 Solo se il vault è già su GitHub (guida «Metti il vault su GitHub»).
@@ -144,12 +128,10 @@ Apri una conversazione nuova nella cartella del vault e scrivi:
 
 Lo aggiorna Claude, la voce più recente in cima.
 
-- [ ] Passo 1 - Le tre skill e su quale vault
+- [ ] Passo 1 - Le due skill e su quale vault
 - [ ] Passo 2 - Il check-up della struttura
 - [ ] Passo 3 - Il check-up della memoria
 - [ ] Passo 4 - Una skill migliora con il lavoro
-- [ ] Passo 5 - Il tuo knowledge
-- [ ] Passo 6 - Nutrire il sistema da fuori
 - [ ] Facoltativo - Una versione di prima, con GitHub
 
 **Registro**

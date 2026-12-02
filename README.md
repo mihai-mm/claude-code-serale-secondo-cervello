@@ -1,6 +1,6 @@
 # Corso Claude Code serale - Modulo 9
 
-Benvenuto. Qui trovi il materiale del modulo 9: **il tuo secondo cervello che cresce, e il tuo sito**. È quello che hai visto con Alberto: tenere in ordine un sistema che usi ogni giorno, far migliorare le skill con il lavoro, mettere da parte quello che vale per tutti i clienti. E poi uscire dal vault per costruire: il sito del Birrificio e un foglio di contatti diventato un'app.
+Benvenuto. Qui trovi il materiale del modulo 9: **il tuo secondo cervello che cresce, e il tuo sito**. È quello che hai visto con Alberto: tenere in ordine un sistema che usi ogni giorno e far migliorare le skill con il lavoro. E poi uscire dal vault per costruire: il sito del Birrificio e un foglio di contatti diventato un'app.
 
 Due strade, indipendenti: mettere in ordine il tuo secondo cervello, e fare il tuo sito o la tua prima app. Le fai tutte e due o una sola, in aula o a casa: decidi tu.
 
@@ -20,13 +20,12 @@ Claude lavora solo dentro il vault: una cartella lasciata nei Download non la le
 
 - **`ESERCITAZIONE.md`**: il punto di partenza. Lo leggi tu e lo legge Claude.
 - **`Da usare con Claude/`**: i file che non leggi tu, li dai a Claude.
-  - *Il tuo secondo cervello in ordine*: sei passi. Le tre skill di pulizia, il check-up della struttura e della memoria, una skill che migliora, il tuo knowledge, una nota da un video. Più un passo facoltativo con GitHub: ritrovare la versione di prima di un file.
-  - *Il tuo sito e la tua prima app*: un sito, il mini-CRM o un'app tua, dalla cartella del progetto al link online.
+  - *Il tuo secondo cervello in ordine*: quattro passi. Le due skill di pulizia, il check-up della struttura e della memoria, una skill che migliora. Più un passo facoltativo con GitHub: ritrovare la versione di prima di un file.
+  - *Il tuo sito e la tua prima app*: il sito della tua attività, il mini-CRM o un'app tua, dalla cartella del progetto al link online. Se non sai cosa costruire, quattro idee pronte.
   - *Metti il vault su GitHub*: GitHub Desktop installato e il tuo vault in una copia privata, con tutte le versioni.
-- **`skill-pronte/`**: `stato-vault`, `stato-memory` e `youtube-notes`, da installare nel vault, e `controlla-sicurezza`, da installare nelle tue skill personali. Istruzioni in `skill-pronte/COME INSTALLARLE.md`.
+- **`skill-pronte/`**: `stato-vault` e `stato-memory`, da installare nel vault; `controlla-sicurezza`, `cybersecurity` e `taste-skill`, da installare nelle tue skill personali. Istruzioni in `skill-pronte/COME INSTALLARLE.md`.
 - **`Gli strumenti per mettere online.md`**: GitHub, Vercel e Supabase, a cosa servono, quanto costano e dove vanno le chiavi. Da leggere prima di pubblicare.
 - **`Traccia del compito.md`**: il compito per casa e l'email da mandare.
-- **`Esempio di knowledge/`**: i quattro cassetti di Alberto, con un esempio ciascuno. Servono a capire come sono fatti: i tuoi li crei con la guida.
 - **`Vault di prova/`**: il vault di Alberto tre mesi dopo, con le crepe viste in aula. Per provare le skill di pulizia senza toccare il tuo.
 - **`mini-crm-partenza.xlsx`**: il foglio da cui parte il mini-CRM, con dati inventati.
 
